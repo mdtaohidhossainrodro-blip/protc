@@ -1,7 +1,8 @@
 # Meraj — Full-Stack Developer Portfolio
 
 My personal portfolio website. Dark premium design with a light mode toggle,
-my projects, skills, programming languages, services and a contact form.
+my projects, skills, programming languages with live runnable program
+examples, services and a contact form.
 
 ## Run locally
 
